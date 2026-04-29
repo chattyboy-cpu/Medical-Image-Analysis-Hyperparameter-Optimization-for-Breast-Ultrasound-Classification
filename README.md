@@ -39,6 +39,7 @@ The dataset is part of the **MedMNIST v2** collection, consisting of 780 breast 
    ```
 
 ## 📈 Results
-The project generates a comprehensive report on the Weights & Biases dashboard, including a **Parallel Coordinates Plot** and a **Parameter Importance** heatmap to identify the best-performing model configuration.
+The project generates a comprehensive report on the Weights & Biases dashboard, including a **Parallel Coordinates Plot** and a **Parameter Importance** heatmap to identify the best-performing model configuration.(https://wandb.ai/dr-laminchatty-university-of-l-aquila/breast_mnist_classification_v2?nw=nwuserdrlaminchatty)
+
 
 
